@@ -1,0 +1,6 @@
+{
+  "name": "Employee Time Tracker",
+  "description": "A beautiful, fully functional Employee Time Tracker and Dashboard with real-time Supabase sync, comprehensive shift recording, detailed reports, employee profiles, and robust fallback persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
